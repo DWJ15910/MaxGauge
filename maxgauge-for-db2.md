@@ -1,0 +1,2 @@
+# MaxGauge for DB2
+
